@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CatStretch — Cozy Longcat Puzzle Game for iPhone &amp; iPad (200 Levels)</title>
+  <meta name="description" content="Play CatStretch, the relaxing cozy longcat puzzle game for iOS. Swipe to stretch 8 adorable plush cats across 200 handcrafted logic levels, 6 worlds, and Daily Worldwide Challenges." />
+  <meta name="keywords" content="CatStretch, cozy cat puzzle game, longcat puzzle game, iOS cat game, relaxing logic puzzle iPhone, sliding cat brain teaser, daily puzzle game iOS, cute plush cat game, cozy mobile game" />
+  <meta name="author" content="CatStretch Studio" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#f07619" />
+  <link rel="canonical" href="https://aitfadillatifa.github.io/catstretch/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CatStretch" />
+  <meta property="og:url" content="https://aitfadillatifa.github.io/catstretch/" />
+  <meta property="og:title" content="CatStretch — Cozy Longcat Puzzle Game for iOS" />
+  <meta property="og:description" content="Stretch, think, and purr through 200 handcrafted cozy logic puzzles across 6 worlds, adopt 8 plush cats, and compete in Daily Worldwide Challenges." />
+  <meta property="og:image" content="https://aitfadillatifa.github.io/catstretch/assets/images/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:image:alt" content="Marmalade the fluffy orange longcat stretching across a sunlit garden puzzle board in CatStretch" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CatStretch — Cozy Longcat Puzzle Game for iPhone &amp; iPad" />
+  <meta name="twitter:description" content="200 handcrafted longcat logic puzzles, 6 cozy worlds, 8 adoptable plush cats, and Daily Worldwide Challenges on iOS." />
+  <meta name="twitter:image" content="https://aitfadillatifa.github.io/catstretch/assets/images/og-cover.jpg" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="assets/images/app-icon.png" />
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Preload Hero LCP Asset & Fonts -->
+  <link rel="preload" as="image" href="assets/images/hero-scene.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data: MobileApplication + VideoObject + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "CatStretch",
+        "alternateName": "CatStretch: Cozy Longcat Puzzles",
+        "applicationCategory": "GameApplication",
+        "applicationSubCategory": "Puzzle",
+        "operatingSystem": "iOS 17.0 or later",
+        "url": "https://aitfadillatifa.github.io/catstretch/",
+        "image": "https://aitfadillatifa.github.io/catstretch/assets/images/og-cover.jpg",
+        "screenshot": [
+          "https://aitfadillatifa.github.io/catstretch/assets/images/hero-scene.jpg",
+          "https://aitfadillatifa.github.io/catstretch/assets/images/gameplay-preview.jpg",
+          "https://aitfadillatifa.github.io/catstretch/assets/images/worlds-showcase.jpg",
+          "https://aitfadillatifa.github.io/catstretch/assets/images/cat-cafe-room.jpg"
+        ],
+        "description": "CatStretch is a relaxing cozy longcat logic puzzle game for iPhone and iPad featuring 200 handcrafted levels across 6 themed worlds, 8 adoptable plush cats, interactive puzzle mechanics, Daily Worldwide Challenges, and Apple Game Center leaderboards.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "CatStretch Free Download",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "CatStretch+ Weekly",
+            "price": "3.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "CatStretch+ Monthly",
+            "price": "5.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "CatStretch+ Yearly",
+            "price": "69.99",
+            "priceCurrency": "USD"
+          }
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "CatStretch Studio",
+          "email": "l.aitfadil7392@uca.ac.ma",
+          "url": "https://aitfadillatifa.github.io/catstretch/"
+        }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "CatStretch Official Gameplay Showcase Trailer",
+        "description": "Explore CatStretch's one-swipe longcat stretching puzzles, 6 handcrafted cozy worlds, teleporter portals, golden fish treats, and 8 adoptable plush cats.",
+        "thumbnailUrl": "https://aitfadillatifa.github.io/catstretch/assets/images/og-cover.jpg",
+        "uploadDate": "2026-12-05T00:00:00Z",
+        "duration": "PT13S",
+        "contentUrl": "https://aitfadillatifa.github.io/catstretch/assets/video/catstretch-trailer.mp4",
+        "embedUrl": "https://aitfadillatifa.github.io/catstretch/#trailer"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What kind of puzzle game is CatStretch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CatStretch is a cozy one-swipe longcat logic puzzle game for iPhone and iPad. Your cat's tail stays anchored while its fluffy body stretches in a straight line until it meets a wall, obstacle, or stop cushion—challenging you to cover tiles, collect golden fish, unlock keys, and curl up in the cozy goal bed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many handcrafted levels and worlds are in CatStretch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CatStretch launches with 200 solver-verified handcrafted levels across 6 themed worlds: Cozy Garden, Cat's Bedroom, The Kitchen, Winter Wonderland, Sakura Garden, and Candy Kingdom, plus a fresh Daily Worldwide Challenge every 24 hours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is CatStretch free to play and does it require an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CatStretch is free to download and play with zero sign-up or login required. Your progress saves automatically on your device, with optional Apple Game Center leaderboards and an optional CatStretch+ subscription for ad-free play, unlimited hints, and exclusive cats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I manage, cancel, or restore my CatStretch+ subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can restore purchases anytime inside the app under Settings > Restore Purchases. To manage or cancel an auto-renewing subscription, open iOS Settings > Apple Account > Subscriptions at least 24 hours before the current billing period ends."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the Daily Worldwide Challenge work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every day at 00:00 UTC, CatStretch generates the exact same verified daily puzzle seed for every player worldwide. Solve it in fewer moves and faster time to grow your Daily Streak, earn bonus coins, and climb the global Daily leaderboard."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./" aria-label="CatStretch Home">
+        <img class="brand-icon" src="assets/images/app-icon.png" alt="CatStretch app icon" width="44" height="44" />
+        <span>CatStretch</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#trailer">Trailer</a>
+        <a href="#gameplay">Gameplay</a>
+        <a href="#worlds">6 Worlds</a>
+        <a href="#cats">Cat Café</a>
+        <a href="#plus">CatStretch+</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#download">Play Free on iOS</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Stretch · Think · Purr — Cozy iOS Logic Game</span>
+          <h1>Stretch Your Cat. Solve <span class="highlight">200 Cozy</span> Logic Puzzles.</h1>
+          <p class="hero-lead">
+            Meet <strong>CatStretch</strong>, the tactile longcat puzzle game built for relaxing brain-teasing sessions on iPhone and iPad. Swipe once to stretch fluffy plush cats across sunlit garden tiles, snap up golden fish treats, warp through glowing portals, and curl up into a 3-star nap.
+          </p>
+
+          <div class="hero-cta-row" id="download">
+            <a class="btn btn-primary" href="#trailer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Watch Gameplay Trailer
+            </a>
+            <a class="btn btn-secondary" href="contact.html">
+              Support &amp; Press Kit
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Game highlights">
+            <div class="stat-item">
+              <span class="stat-value">200</span>
+              <span class="stat-label">Verified Levels</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">6</span>
+              <span class="stat-label">Themed Worlds</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">8</span>
+              <span class="stat-label">Plush Cats</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Daily</span>
+              <span class="stat-label">Global Seed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img
+              src="assets/images/hero-scene.jpg"
+              alt="Marmalade the fluffy orange-and-white tabby longcat stretching across warm stone garden puzzle tiles toward golden fish treats and a lavender cushion bed"
+              width="1600"
+              height="900"
+              fetchpriority="high"
+            />
+            <a class="play-pill" href="#trailer">
+              <span class="play-circle" aria-hidden="true">▶</span>
+              <span>Play 13s Showcase</span>
+            </a>
+          </div>
+
+          <div class="floating-badge" aria-label="Zero sign-up required">
+            <img src="assets/images/cat-logo.png" alt="Marmalade mascot" width="38" height="38" />
+            <div>
+              <strong>Instant Play on iOS</strong>
+              <span>No Account Required · Free to Start</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Promo Trailer & Core Mechanics -->
+    <section class="section" id="trailer">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Official Showcase Video</span>
+          <h2>Simple to Swipe. Surprisingly Deep to Master.</h2>
+          <p>Every puzzle in CatStretch is verified by our built-in solver to guarantee a fair, satisfying 3-star path—no unfair guesses, no timers rushing your cozy flow.</p>
+        </div>
+
+        <div class="trailer-grid">
+          <div class="video-card">
+            <video
+              id="promo-video"
+              controls
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="assets/images/hero-scene.jpg"
+              aria-label="CatStretch official gameplay trailer showcasing cozy longcat puzzles, 6 worlds, and plush cats"
+            >
+              <source src="assets/video/catstretch-trailer.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video. View our artwork gallery below.
+            </video>
+            <div class="video-caption">
+              <span>CatStretch Official Showcase (HD 720p)</span>
+              <span>200 Handcrafted iOS Puzzles</span>
+            </div>
+          </div>
+
+          <div class="mechanics-stack">
+            <article class="mechanic-card">
+              <span class="mechanic-num">1</span>
+              <div>
+                <h3>Anchored-Tail Longcat Physics</h3>
+                <p>Swipe up, down, left, or right. Your cat's striped tail stays rooted while its plush body stretches cleanly until hitting a wall, crate, or cushion.</p>
+              </div>
+            </article>
+            <article class="mechanic-card">
+              <span class="mechanic-num">2</span>
+              <div>
+                <h3>Clever Puzzle Elements</h3>
+                <p>Glide across slippery ice to shatter frozen barriers, stop mid-corridor on sticky cushions, push crates into floor slots, and unlock color-coded gates.</p>
+              </div>
+            </article>
+            <article class="mechanic-card">
+              <span class="mechanic-num">3</span>
+              <div>
+                <h3>Smart Solver Hints &amp; Instant Undo</h3>
+                <p>Stuck on a brain-twisting corner? Undo any stretch in one tap or ask the live BFS puzzle solver for the exact next winning direction.</p>
+              </div>
+            </article>
+            <article class="mechanic-card">
+              <span class="mechanic-num">4</span>
+              <div>
+                <h3>Worldwide Daily Challenge</h3>
+                <p>Every 24 hours at 00:00 UTC, players everywhere receive the exact same daily seed. Build your streak and post top scores to Apple Game Center.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tactile Gameplay Spotlight -->
+    <section class="section section-warm" id="gameplay">
+      <div class="container spotlight-grid">
+        <div class="art-card">
+          <img
+            src="assets/images/gameplay-preview.jpg"
+            alt="Top-down view of a CatStretch puzzle board showing an orange longcat stretched in an L-shape around wooden blocks toward a golden fish, brass key, glowing purple portal, and cozy cat bed"
+            width="1600"
+            height="1200"
+            loading="lazy"
+          />
+        </div>
+
+        <div>
+          <span class="eyebrow">Tactile Puzzle Craft</span>
+          <h2>Every Tile Tells You What It Does</h2>
+          <p style="color: var(--ink-secondary); margin: 0;">
+            Designed at 60 FPS with SpriteKit and soft haptic feedback, CatStretch pairs crisp visual clarity with cozy audio ambience—gentle purrs, paw pads, wood knocks, and starry chimes.
+          </p>
+
+          <div class="feature-list">
+            <div class="feature-chip">
+              <strong>Golden Fish Treats</strong>
+              <span>Plan detours to snag every sparkling fish on the board for bonus coins.</span>
+            </div>
+            <div class="feature-chip">
+              <strong>Swirling Portals</strong>
+              <span>Warp mid-stretch from one glowing sakura portal straight out the other side.</span>
+            </div>
+            <div class="feature-chip">
+              <strong>Keys &amp; Locked Gates</strong>
+              <span>Collect matching brass keys to swing open blocked corridors in one fluid path.</span>
+            </div>
+            <div class="feature-chip">
+              <strong>3-Star Mastery</strong>
+              <span>Beat the level par moves to earn 3 golden stars and unlock new worlds faster.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Handcrafted Cozy Worlds -->
+    <section class="section" id="worlds">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">6 Distinct Environments</span>
+          <h2>Journey Through 6 Handcrafted Cozy Worlds</h2>
+          <p>Each world introduces fresh puzzle twists, custom ambient soundscapes, and charming visual themes across 200 thoughtfully paced levels.</p>
+        </div>
+
+        <div class="panorama-frame">
+          <img
+            src="assets/images/worlds-showcase.jpg"
+            alt="Miniature 3D diorama of all six CatStretch worlds: Cozy Garden, Cat's Bedroom, The Kitchen, Winter Wonderland, Sakura Garden, and Candy Kingdom"
+            width="1600"
+            height="900"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="worlds-grid">
+          <article class="world-card">
+            <span class="world-tag">World 1 · Starter</span>
+            <h3>Cozy Garden</h3>
+            <p>Sunlit stone tiles, blooming daisies, and gentle introductory stretches that teach anchored-tail routing and stop cushions.</p>
+          </article>
+          <article class="world-card">
+            <span class="world-tag">World 2 · Twilight</span>
+            <h3>Cat's Bedroom</h3>
+            <p>Warm bedside lamps, moonlit windows, and key-and-lock corridors that reward planning two moves ahead.</p>
+          </article>
+          <article class="world-card">
+            <span class="world-tag">World 3 · Bakery</span>
+            <h3>The Kitchen</h3>
+            <p>Warm wooden counters featuring pushable crates, floor slots, and clever limited-move logic challenges.</p>
+          </article>
+          <article class="world-card">
+            <span class="world-tag">World 4 · Frost</span>
+            <h3>Winter Wonderland</h3>
+            <p>Sparkling snowbanks and slick ice corridors where building stretch momentum shatters crystalline ice barriers.</p>
+          </article>
+          <article class="world-card">
+            <span class="world-tag">World 5 · Early Access</span>
+            <h3>Sakura Garden</h3>
+            <p>Drifting cherry blossoms and paired teleporter portals that bend space across multi-chamber zen boards.</p>
+          </article>
+          <article class="world-card">
+            <span class="world-tag">World 6 · Grand Finale</span>
+            <h3>Candy Kingdom</h3>
+            <p>Every mechanic combined into sweet, satisfying master puzzles designed for true longcat strategists.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cat Café Collection -->
+    <section class="section section-dark" id="cats">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Adopt &amp; Customize</span>
+          <h2>Collect 8 Adorable Plush Cats in Your Cat Café</h2>
+          <p>Earn stars and coins as you play to adopt new stretching companions—and dress them up with Royal Crowns, Crimson Bow Ties, Sakura Petals, and Starlight Halos.</p>
+        </div>
+
+        <div class="cafe-banner">
+          <img
+            src="assets/images/cat-cafe-room.jpg"
+            alt="CatStretch Cat Cafe lounge with six fluffy 3D plush cats relaxing on purple cushions in warm sunlight"
+            width="1600"
+            height="900"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="cats-grid">
+          <article class="cat-card">
+            <div class="cat-avatar"><img src="assets/images/cat-orange.png" alt="Marmalade orange tabby cat" width="72" height="72" loading="lazy" /></div>
+            <h3>Marmalade</h3>
+            <span class="cat-breed">Orange &amp; White Longcat</span>
+            <p>Our signature sunbeam-loving hero with snowy white paws and a striped tail.</p>
+          </article>
+          <article class="cat-card">
+            <div class="cat-avatar"><img src="assets/images/cat-black.png" alt="Shadow black cat" width="72" height="72" loading="lazy" /></div>
+            <h3>Shadow</h3>
+            <span class="cat-breed">Midnight Void Cat</span>
+            <p>Silent, sleek, and mysteriously twice as long in the moonlight.</p>
+          </article>
+          <article class="cat-card">
+            <div class="cat-avatar"><img src="assets/images/cat-white.png" alt="Snowball white cat" width="72" height="72" loading="lazy" /></div>
+            <h3>Snowball</h3>
+            <span class="cat-breed">Fluffy Cloud Cat</span>
+            <p>Soft as fresh winter snow and always ready to curl into a cozy box.</p>
+          </article>
+          <article class="cat-card">
+            <div class="cat-avatar"><img src="assets/images/cat-gray_tabby.png" alt="Misty silver tabby cat" width="72" height="72" loading="lazy" /></div>
+            <h3>Misty</h3>
+            <span class="cat-breed">Silver Striped Tabby</span>
+            <p>Curious strategist who maps out every puzzle three swipes ahead.</p>
+          </article>
+          <article class="cat-card">
+            <div class="cat-avatar"><img src="assets/images/cat-calico.png" alt="Patches calico cat" width="72" height="72" loading="lazy" /></div>
+            <h3>Patches</h3>
+            <span class="cat-breed">Lucky Tri-Color Calico</span>
+            <p>Brings good fortune and extra sparkle to every corner turn.</p>
+          </article>
+          <article class="cat-card">
+            <div class="cat-avatar"><img src="assets/images/cat-tuxedo.png" alt="Sir Whiskers tuxedo cat" width="72" height="72" loading="lazy" /></div>
+            <h3>Sir Whiskers</h3>
+            <span class="cat-breed">Dapper Tuxedo Cat</span>
+            <p>Formally dressed in black and white for the grandest puzzle halls.</p>
+          </article>
+          <article class="cat-card">
+            <div class="cat-avatar"><img src="assets/images/cat-siamese.png" alt="Siam cream point Siamese cat" width="72" height="72" loading="lazy" /></div>
+            <h3>Siam</h3>
+            <span class="cat-breed">Cream Point Siamese · Plus</span>
+            <p>Graceful, vocal, and an expert at portal shortcuts across Sakura Garden.</p>
+          </article>
+          <article class="cat-card">
+            <div class="cat-avatar"><img src="assets/images/cat-ginger_kitten.png" alt="Pip ginger kitten" width="72" height="72" loading="lazy" /></div>
+            <h3>Pip</h3>
+            <span class="cat-breed">Tiny Ginger Kitten · Plus</span>
+            <p>Small paws, boundless curiosity, and massive stretch energy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CatStretch+ Transparent Pricing -->
+    <section class="section section-warm" id="plus">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Optional Upgrade</span>
+          <h2>Play Free Forever—or Upgrade to CatStretch+</h2>
+          <p>All 200 levels can be played for free. Choose an optional CatStretch+ auto-renewable membership on iOS for a 100% ad-free cozy experience.</p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card">
+            <h3 class="plan-name">Weekly CatStretch+</h3>
+            <div class="plan-price">$3.99 <span>/ week</span></div>
+            <p class="plan-desc">Flexible 1-week auto-renewable plan for weekend puzzle binges.</p>
+            <ul class="plan-perks">
+              <li>100% Ad-Free Gameplay</li>
+              <li>Unlimited Smart Solver Hints</li>
+              <li>Exclusive Siam &amp; Pip Cats + Royal Gear</li>
+              <li>Early Access to Sakura &amp; Candy Worlds</li>
+              <li>+25% Level Coins &amp; +50% Daily Rewards</li>
+            </ul>
+          </article>
+
+          <article class="plan-card">
+            <span class="plan-badge">POPULAR</span>
+            <h3 class="plan-name">Monthly CatStretch+</h3>
+            <div class="plan-price">$5.99 <span>/ month</span></div>
+            <p class="plan-desc">Ideal for daily streak builders and cozy evening brain teasers.</p>
+            <ul class="plan-perks">
+              <li>100% Ad-Free Gameplay</li>
+              <li>Unlimited Smart Solver Hints</li>
+              <li>Exclusive Siam &amp; Pip Cats + Royal Gear</li>
+              <li>Early Access to Sakura &amp; Candy Worlds</li>
+              <li>+25% Level Coins &amp; +50% Daily Rewards</li>
+            </ul>
+          </article>
+
+          <article class="plan-card featured">
+            <span class="plan-badge">BEST VALUE</span>
+            <h3 class="plan-name">Yearly CatStretch+</h3>
+            <div class="plan-price">$69.99 <span>/ year</span></div>
+            <p class="plan-desc">Full year of uninterrupted stretching with maximum long-term value.</p>
+            <ul class="plan-perks">
+              <li>100% Ad-Free Gameplay</li>
+              <li>Unlimited Smart Solver Hints</li>
+              <li>Exclusive Siam &amp; Pip Cats + Royal Gear</li>
+              <li>Early Access to Sakura &amp; Candy Worlds</li>
+              <li>+25% Level Coins &amp; +50% Daily Rewards</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="legal-footnote">
+          <strong>Auto-Renewal Disclosure:</strong> Subscriptions (<code>stretch_weekly</code>, <code>stretch_monthly</code>, <code>stretch_yearly</code>) are billed to your Apple Account at confirmation of purchase and automatically renew unless cancelled at least 24 hours before the end of the current period. Manage or cancel anytime in <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong>. See our <a href="terms.html">Terms of Use</a> and <a href="privacy.html">Privacy Policy</a> for full details.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2>Everything You Need to Know About CatStretch</h2>
+          <p>Quick answers about gameplay, privacy, daily challenges, and Apple App Store subscriptions.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>What kind of puzzle game is CatStretch?</summary>
+            <div class="faq-answer">
+              CatStretch is a cozy one-swipe longcat logic puzzle game for iPhone and iPad. Your cat's tail stays anchored while its fluffy body stretches in a straight line until it hits a wall, obstacle, or stop cushion—challenging you to collect golden fish, activate portals, unlock keys, and reach the cozy goal bed in par moves.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How many handcrafted levels and worlds are included?</summary>
+            <div class="faq-answer">
+              CatStretch includes <strong>200 solver-verified handcrafted levels</strong> across 6 distinct worlds—Cozy Garden, Cat's Bedroom, The Kitchen, Winter Wonderland, Sakura Garden, and Candy Kingdom—plus a fresh worldwide Daily Challenge every day.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do I need to create an account or sign in to play?</summary>
+            <div class="faq-answer">
+              No. CatStretch launches straight into gameplay with zero account creation or login walls. Your puzzle progress, stars, coins, and unlocked cats are saved directly on your device, and you can optionally use Apple Game Center for global leaderboards.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does the Daily Worldwide Challenge work?</summary>
+            <div class="faq-answer">
+              At 00:00 UTC each day, CatStretch unlocks a deterministic daily puzzle seed shared by every player globally. Solve it efficiently to grow your Daily Streak, earn extra coins, and compare your move count and time on the Daily leaderboard.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I restore or cancel a CatStretch+ subscription?</summary>
+            <div class="faq-answer">
+              To restore purchases on a new device, open CatStretch and tap <strong>Settings &gt; Restore Purchases</strong>. To change or cancel your subscription, go to <strong>iOS Settings &gt; [Your Name] &gt; Subscriptions &gt; CatStretch</strong> at least 24 hours before renewal.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to Stretch, Think &amp; Purr?</h2>
+            <p>Have a question, feedback, or privacy request? Our team responds personally within 24–48 business hours.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a class="btn btn-primary" href="contact.html">Contact Support</a>
+            <a class="btn btn-secondary" href="privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="./">
+            <img class="brand-icon" src="assets/images/app-icon.png" alt="CatStretch logo" width="40" height="40" loading="lazy" />
+            <span>CatStretch</span>
+          </a>
+          <p style="margin: 0; font-size: 0.92rem; max-width: 34ch;">
+            A warm, cozy longcat logic puzzle game crafted for iPhone and iPad. Stretch across 200 handcrafted levels and adopt 8 plush companions.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#trailer">Official Trailer</a></li>
+            <li><a href="#gameplay">How to Play</a></li>
+            <li><a href="#worlds">6 Cozy Worlds</a></li>
+            <li><a href="#cats">Cat Café Roster</a></li>
+            <li><a href="#plus">CatStretch+ Plans</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal &amp; Compliance</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use (EULA)</a></li>
+            <li><a href="app-ads.txt">app-ads.txt</a></li>
+            <li><a href="sitemap.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="mailto:l.aitfadil7392@uca.ac.ma">l.aitfadil7392@uca.ac.ma</a></li>
+            <li><a href="#faq">Player FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 CatStretch. All rights reserved.</span>
+        <span>Apple, App Store, iPhone, iPad, and Game Center are trademarks of Apple Inc.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('nav-toggle');
+      const nav = document.getElementById('primary-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          const isOpen = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+        nav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            nav.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
